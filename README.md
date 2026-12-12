@@ -1,6 +1,5 @@
 # KuTu
 
-# KuTu
 Windows bilgisayarınızı daha kolay yönetmenize yardımcı olan küçük komut dosyaları.
 ## Araçlar
 | Dosya | Ne yapar? |
